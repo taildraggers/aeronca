@@ -1,8 +1,8 @@
 {
  "version": 1,
  "page_title": "Other Aeronca Ads on the Web",
- "updated": "2026-11-29T21:14:07+00:00",
- "count": 18,
+ "updated": "2026-12-01T03:42:16+00:00",
+ "count": 16,
  "disclaimer": "External listings are provided for informational purposes. Taildraggers.com is not affiliated with or endorsed by the originating listing sites. Listing information remains the responsibility of the original publisher. Clicking an external listing will take you to the source website.",
  "search_heading": "Search More Aeronca Listings",
  "search_intro": "View additional Aeronca Aircraft listings at these fine sites:",
@@ -21,6 +21,16 @@
   }
  ],
  "listings": [
+  {
+   "title": "Aeronca Champ",
+   "url": "https://www.barnstormers.com/classified-2086496-Aeronca-Champ.html",
+   "price": "$23,500",
+   "price_value": 23500,
+   "location": "Shelbyville, IN",
+   "date_posted": "November 30, 2026",
+   "date": "2026-11-30",
+   "site": "Barnstormers.com"
+  },
   {
    "title": "Aeronca Champ",
    "url": "https://www.barnstormers.com/classified-2086320-Aeronca-Tri-Champ-want-project.html",
@@ -142,16 +152,6 @@
    "site": "Barnstormers.com"
   },
   {
-   "title": "1946 Aeronca 7AC",
-   "url": "https://www.barnstormers.com/classified-2082601-1946-Aeronca-7AC-Champ.html",
-   "price": "$30,000",
-   "price_value": 30000,
-   "location": "Catawba, NC",
-   "date_posted": "November 8, 2026",
-   "date": "2026-11-08",
-   "site": "Barnstormers.com"
-  },
-  {
    "title": "1946 Aeronca 7BCM",
    "url": "https://www.barnstormers.com/classified-2039237-Aeronca-7BCM-Champ---1946.html",
    "price": "$7,875",
@@ -179,26 +179,6 @@
    "location": "Sioux Falls, SD",
    "date_posted": "November 2, 2026",
    "date": "2026-11-02",
-   "site": "Barnstormers.com"
-  },
-  {
-   "title": "Aeronca 7EC",
-   "url": "https://www.barnstormers.com/classified-2075335-Aeronca-Champ-7EC-serial-532.html",
-   "price": "$39,900",
-   "price_value": 39900,
-   "location": "Livingston, TX",
-   "date_posted": "October 31, 2026",
-   "date": "2026-10-31",
-   "site": "Barnstormers.com"
-  },
-  {
-   "title": "1946 Aeronca 7AC",
-   "url": "https://www.barnstormers.com/classified-2070538-1946-Aeronca-7Ac.html",
-   "price": "$58,000",
-   "price_value": 58000,
-   "location": "Lewiston, ID",
-   "date_posted": "October 15, 2026",
-   "date": "2026-10-15",
    "site": "Barnstormers.com"
   }
  ]
