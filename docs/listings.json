@@ -1,7 +1,7 @@
 {
  "version": 1,
  "page_title": "Other Aeronca Ads on the Web",
- "updated": "2026-12-02T11:41:34+00:00",
+ "updated": "2026-12-03T15:46:22+00:00",
  "count": 16,
  "disclaimer": "External listings are provided for informational purposes. Taildraggers.com is not affiliated with or endorsed by the originating listing sites. Listing information remains the responsibility of the original publisher. Clicking an external listing will take you to the source website.",
  "search_heading": "Search More Aeronca Listings",
@@ -21,6 +21,16 @@
   }
  ],
  "listings": [
+  {
+   "title": "1946 Aeronca 7DC",
+   "url": "https://www.barnstormers.com/classified-2086911-1946-Aeronca-Champ-7DC.html",
+   "price": "$8,500",
+   "price_value": 8500,
+   "location": "Caddo Mills, TX",
+   "date_posted": "December 2, 2026",
+   "date": "2026-12-02",
+   "site": "Barnstormers.com"
+  },
   {
    "title": "Aeronca Champ",
    "url": "https://www.barnstormers.com/classified-2086496-Aeronca-Champ.html",
@@ -169,16 +179,6 @@
    "location": "Shawano, WI",
    "date_posted": "November 3, 2026",
    "date": "2026-11-03",
-   "site": "Barnstormers.com"
-  },
-  {
-   "title": "1946 Aeronca 7AC",
-   "url": "https://www.barnstormers.com/classified-2073788-1946-Aeronca-7AC-Champ-Project.html",
-   "price": "$15,000",
-   "price_value": 15000,
-   "location": "Sioux Falls, SD",
-   "date_posted": "November 2, 2026",
-   "date": "2026-11-02",
    "site": "Barnstormers.com"
   }
  ]
