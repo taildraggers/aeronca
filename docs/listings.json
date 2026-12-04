@@ -1,8 +1,8 @@
 {
  "version": 1,
  "page_title": "Other Aeronca Ads on the Web",
- "updated": "2026-12-03T15:46:22+00:00",
- "count": 16,
+ "updated": "2026-12-04T21:26:48+00:00",
+ "count": 14,
  "disclaimer": "External listings are provided for informational purposes. Taildraggers.com is not affiliated with or endorsed by the originating listing sites. Listing information remains the responsibility of the original publisher. Clicking an external listing will take you to the source website.",
  "search_heading": "Search More Aeronca Listings",
  "search_intro": "View additional Aeronca Aircraft listings at these fine sites:",
@@ -22,13 +22,23 @@
  ],
  "listings": [
   {
-   "title": "1946 Aeronca 7DC",
-   "url": "https://www.barnstormers.com/classified-2086911-1946-Aeronca-Champ-7DC.html",
-   "price": "$8,500",
-   "price_value": 8500,
-   "location": "Caddo Mills, TX",
-   "date_posted": "December 2, 2026",
-   "date": "2026-12-02",
+   "title": "1946 Aeronca Champ",
+   "url": "https://www.barnstormers.com/classified-2084194-1946-AERONCA-CHAMP.html",
+   "price": "$33,900",
+   "price_value": 33900,
+   "location": "Carlisle, AR",
+   "date_posted": "December 4, 2026",
+   "date": "2026-12-04",
+   "site": "Barnstormers.com"
+  },
+  {
+   "title": "1949 Aeronca Champ",
+   "url": "https://www.barnstormers.com/classified-2087232-1949-Aeronca-Champ.html",
+   "price": "$39,500",
+   "price_value": 39500,
+   "location": "Placerville, CA",
+   "date_posted": "December 4, 2026",
+   "date": "2026-12-04",
    "site": "Barnstormers.com"
   },
   {
@@ -92,16 +102,6 @@
    "site": "Barnstormers.com"
   },
   {
-   "title": "1946 Aeronca Champ",
-   "url": "https://www.barnstormers.com/classified-2084194-1946-AERONCA-CHAMP.html",
-   "price": "$33,900",
-   "price_value": 33900,
-   "location": "Carlisle, AR",
-   "date_posted": "November 17, 2026",
-   "date": "2026-11-17",
-   "site": "Barnstormers.com"
-  },
-  {
    "title": "1941 Aeronca 65CA",
    "url": "https://www.barnstormers.com/classified-2083899-1941-AERONCA-65CA-SUPER-CHIEF.html",
    "price": "$8,000",
@@ -159,26 +159,6 @@
    "location": "Bertram, TX",
    "date_posted": "November 9, 2026",
    "date": "2026-11-09",
-   "site": "Barnstormers.com"
-  },
-  {
-   "title": "1946 Aeronca 7BCM",
-   "url": "https://www.barnstormers.com/classified-2039237-Aeronca-7BCM-Champ---1946.html",
-   "price": "$7,875",
-   "price_value": 7875,
-   "location": "Rice, WA",
-   "date_posted": "November 4, 2026",
-   "date": "2026-11-04",
-   "site": "Barnstormers.com"
-  },
-  {
-   "title": "1949 Aeronca Sedan",
-   "url": "https://www.barnstormers.com/classified-2081830-1949-Aeronca-Sedan-Seaplane.html",
-   "price": "$110,000",
-   "price_value": 110000,
-   "location": "Shawano, WI",
-   "date_posted": "November 3, 2026",
-   "date": "2026-11-03",
    "site": "Barnstormers.com"
   }
  ]
