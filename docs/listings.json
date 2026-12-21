@@ -1,8 +1,8 @@
 {
  "version": 1,
  "page_title": "Other Aeronca Ads on the Web",
- "updated": "2026-12-20T17:40:18+00:00",
- "count": 10,
+ "updated": "2026-12-21T21:35:34+00:00",
+ "count": 11,
  "disclaimer": "External listings are provided for informational purposes. Taildraggers.com is not affiliated with or endorsed by the originating listing sites. Listing information remains the responsibility of the original publisher. Clicking an external listing will take you to the source website.",
  "search_heading": "Search More Aeronca Listings",
  "search_intro": "View additional Aeronca Aircraft listings at these fine sites:",
@@ -21,6 +21,36 @@
   }
  ],
  "listings": [
+  {
+   "title": "1949 Aeronca Champ",
+   "url": "https://www.barnstormers.com/classified-2087232-1949-Aeronca-Champ.html",
+   "price": "$39,500",
+   "price_value": 39500,
+   "location": "Placerville, CA",
+   "date_posted": "December 21, 2026",
+   "date": "2026-12-21",
+   "site": "Barnstormers.com"
+  },
+  {
+   "title": "Aeronca 11AC",
+   "url": "https://www.barnstormers.com/classified-2090361-AERONCA-SUPER-CHIEF-11AC.html",
+   "price": "$28,500",
+   "price_value": 28500,
+   "location": "Aitkin, MN",
+   "date_posted": "December 21, 2026",
+   "date": "2026-12-21",
+   "site": "Barnstormers.com"
+  },
+  {
+   "title": "Aeronca Chief",
+   "url": "https://www.barnstormers.com/classified-2085431-Aeronca-Chief.html",
+   "price": "Contact for price",
+   "price_value": 0,
+   "location": "Cedar Hill, TN",
+   "date_posted": "December 21, 2026",
+   "date": "2026-12-21",
+   "site": "Barnstormers.com"
+  },
   {
    "title": "Aeronca Chief",
    "url": "https://www.barnstormers.com/classified-2074643-Aeronca-Chief.html",
@@ -43,9 +73,9 @@
   },
   {
    "title": "1946 Aeronca Chief",
-   "url": "https://www.barnstormers.com/classified-2083406-1946-Aeronca-Chief.html",
-   "price": "$29,000",
-   "price_value": 29000,
+   "url": "https://www.barnstormers.com/classified-2083406-1946-Aeronca-Chief-N9758E.html",
+   "price": "$27,500",
+   "price_value": 27500,
    "location": "Downingtown, PA",
    "date_posted": "December 8, 2026",
    "date": "2026-12-08",
@@ -72,16 +102,6 @@
    "site": "Barnstormers.com"
   },
   {
-   "title": "1949 Aeronca Champ",
-   "url": "https://www.barnstormers.com/classified-2087232-1949-Aeronca-Champ.html",
-   "price": "$39,500",
-   "price_value": 39500,
-   "location": "Placerville, CA",
-   "date_posted": "December 4, 2026",
-   "date": "2026-12-04",
-   "site": "Barnstormers.com"
-  },
-  {
    "title": "Aeronca Champ",
    "url": "https://www.barnstormers.com/classified-2086496-Aeronca-Champ.html",
    "price": "$23,500",
@@ -99,16 +119,6 @@
    "location": "Necedah, WI",
    "date_posted": "November 29, 2026",
    "date": "2026-11-29",
-   "site": "Barnstormers.com"
-  },
-  {
-   "title": "Aeronca Chief",
-   "url": "https://www.barnstormers.com/classified-2085431-Aeronca-Chief.html",
-   "price": "Contact for price",
-   "price_value": 0,
-   "location": "Cedar Hill, TN",
-   "date_posted": "November 24, 2026",
-   "date": "2026-11-24",
    "site": "Barnstormers.com"
   },
   {
